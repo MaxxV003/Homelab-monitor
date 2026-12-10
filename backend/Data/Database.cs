@@ -1,6 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using Backend.Models;
 
+namespace Backend.Data;
+
 // Context that is used to perform database queries with.
 public class DB : DbContext
 {
