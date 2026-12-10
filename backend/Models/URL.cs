@@ -6,9 +6,9 @@ public class URL
   public DateTime? LastHealthCheck { get; private set; }
   public bool IsHealthy { get; private set; }
 
-  public URL(string link)
+  public URL(string url)
   {
-    Url = link;
+    Url = url;
     LastHealthCheck = null;
     IsHealthy = true;
   }
