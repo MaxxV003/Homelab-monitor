@@ -8,5 +8,9 @@ public class DB : DbContext
 {
   public DbSet<URL> URLs { get; set; }
 
-  public DB(DbContextOptions<DB> options) : base(options) { }
+  protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+  {
+    optionsBuilder.UseInMemoryDatabase(
+        "development_db");
+  }
 }
