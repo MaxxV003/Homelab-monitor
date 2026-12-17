@@ -6,16 +6,16 @@ public class URL
   public string Url { get; set; }
   public DateTime? LastHealthCheck { get; set; }
   public bool IsHealthy { get; set; }
-  private static int InstanceID = 0;
+  private static int InstanceCount = 0;
 
   public URL(string url)
   {
-    ID = InstanceID;
+    ID = InstanceCount;
     Url = url;
     LastHealthCheck = null;
     IsHealthy = true;
 
-    InstanceID++;
+    InstanceCount++;
   }
 
 }
